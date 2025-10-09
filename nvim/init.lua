@@ -27,6 +27,8 @@ require "lazy_setup"
 require "polish"
 require("luasnip.loaders.from_lua").load({ paths = {"~/.config/nvim/lua/snippets"} })
 
+vim.opt.whichwrap:append("<>,h,l")
+
 return {
   { import = "astrocommunity.pack.typescript" },
   {
@@ -49,6 +51,9 @@ return {
     "AstroNvim/astrolsp",
     ---@type AstroLSPOpts
     opts = {
+      formatting = {
+        format_on_save = true,
+      },
       ---@diagnostic disable: missing-fields
       config = {
         svelte = {
