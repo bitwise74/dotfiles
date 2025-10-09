@@ -3,7 +3,7 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
 end
 
-fzf_configure_bindings --directory=\cf --variables=\e\cv
+# fzf_configure_bindings --directory=\cf --variables=\e\cv
 
 alias dcb="docker compose build"
 alias dup="docker compose up"
