@@ -1,0 +1,80 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "edit_predictions": {
+    "mode": "subtle"
+  },
+  "centered_layout": {
+    "left_padding": 0.2
+  },
+  "terminal": {
+    "dock": "bottom"
+  },
+  "relative_line_numbers": "wrapped",
+  "active_pane_modifiers": {
+    "inactive_opacity": 1.0
+  },
+  "bottom_dock_layout": "contained",
+  "tabs": {
+    "close_position": "right",
+    "file_icons": true,
+    "git_status": false
+  },
+  "tab_bar": {
+    "show_tab_bar_buttons": true,
+    "show_nav_history_buttons": false,
+    "show": true
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_sign_in": false,
+    "show_branch_icon": true
+  },
+  "project_panel": {
+    "file_icons": true,
+    "folder_icons": false,
+    "entry_spacing": "standard",
+    "hide_root": true,
+    "scrollbar": {
+      "show": "never"
+    },
+    "git_status": true,
+    "button": true
+  },
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 2000
+    }
+  },
+  "buffer_line_height": "standard",
+  "sticky_scroll": {
+    "enabled": false
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "base_keymap": "VSCode",
+  "minimap": {
+    "show": "never"
+  },
+  "buffer_font_fallbacks": ["monospace", "monospace"],
+  "buffer_font_family": "SpaceMono Nerd",
+  "icon_theme": "Catppuccin Mocha",
+  "ui_font_size": 16.0,
+  "buffer_font_size": 12.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Catppuccin Mocha"
+  },
+  "features": {
+    "edit_prediction_provider": "copilot"
+  }
+}
