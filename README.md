@@ -1,5 +1,7 @@
 This repo is mainly meant for my use to sync dotfiles between my laptop and PC, hence there's no install script.
 
+![screenshot](https://i.imgur.com/9vuTgIk.png)
+
 ### Install these packages:
 ```sh
 yay -S btop \
