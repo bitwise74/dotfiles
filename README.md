@@ -1,22 +1,39 @@
-# dotfiles
-My arch linux dotfiles. Very TODO
+This repo is mainly meant for my use to sync dotfiles between my laptop and PC, hence there's no install script.
 
-<img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/31f28692-78f7-4650-9e29-4afe9af84ccd" />
-
-# Requirements
-- Terminal access
-- Basic packages (`base-devel git`)
-
-# Installation
-- TODO: write an install script
-
-# Dependencies
-AUR helper needed for some packages
-```fish
-paru -S hyprland fish fastfetch kitty rofi xdg-desktop-portal-hyprland ags-hyprpanel-git flameshot clipse pipewire pipewire-alsa pipewire-jack pipewire-pulse swww brightnessctl
+### Install these packages:
+```sh
+yay -S btop \
+       dms-shell-bin \
+       hyprland \
+       kitty \
+       rofi \
+       zed \
+       helium-browser-bin \
+       starship \
+       vesktop-bin \
+       clipse-bin \
+       emptty \
+       power-proflies-daemon \
+       go \
+       rust \
+       thunar \
+       thunar-archive-plugin \
+       thunar-volman \
+       tumbler \
+       ttf-jetbrains-mono \
+       ttf-mononoki-nerd
 ```
+This should be enough to get the basic setup working. Modify as you wish, but keep in mind some of those are 
+needed for the config to work correctly
 
-Some other apps I use:
-```fish
-paru -S zoxide vesktop-bin thunar thunar-volman tmux obsidian ly lite-lx go fzf neofetch
+### Copy dotfiles
+```sh
+cd dotfiles
+
+# Move the old ones somewhere
+mkdir ~/config-backup
+mv ~/.config/* ~/config-backup/
+
+# Move new ones
+mv config/* ~/.config
 ```

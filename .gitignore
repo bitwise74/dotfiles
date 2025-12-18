@@ -1,14 +1,17 @@
 *
 
-!nvim
 !hypr
 !fastfetch
-!fish
 !fish/config.fish
 !kitty
 !hyprpanel
 !rofi
 !.gitignore
 !hypr/hypridle.conf
-
-hypr/mouse.conf
+!zed
+!starship
+!starship.toml
+!Trolltech.conf
+!DankMaterialShell
+!btop
+!README.md
