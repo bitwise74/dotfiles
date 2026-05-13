@@ -39,3 +39,10 @@ mv ~/.config/* ~/config-backup/
 # Move new ones
 mv config/* ~/.config
 ```
+
+### Recommended
+For better layout control:
+```sh
+hyprpm add https://github.com/outfoxxed/hy3
+hyprpm enable hy3
+```
