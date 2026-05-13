@@ -1,0 +1,6 @@
+require("animations")
+require("autostart")
+require("binds")
+require("other")
+require("rules")
+require("vars")
